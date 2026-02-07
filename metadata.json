@@ -1,0 +1,7 @@
+{
+  "name": "Altitude 500 - Institut de Beauté",
+  "description": "Landing page élégante et zen pour l'institut de beauté Altitude 500 à Grasse, mettant en avant les soins de Florence, les avis clients et les prestations de bien-être.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
